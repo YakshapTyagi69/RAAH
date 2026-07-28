@@ -1,0 +1,12 @@
+.hero-layout { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 32px; align-items: center; min-height: 70vh; }
+.hero-copy h2 { font-size: clamp(2rem, 4vw, 3.2rem); margin: 8px 0 12px; line-height: 1.1; }
+.hero-text { font-size: 1.04rem; color: var(--muted); max-width: 620px; line-height: 1.7; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 24px; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.25em; font-size: 0.78rem; color: var(--secondary); font-weight: 700; }
+.hero-art { display: flex; justify-content: center; }
+.art-card { width: min(100%, 440px); aspect-ratio: 1 / 1; border-radius: 32px; background: linear-gradient(145deg, #e9fff8, #dff3ff); position: relative; overflow: hidden; box-shadow: 0 20px 45px rgba(15,88,84,0.16); }
+.emoji { position: absolute; font-size: 70px; animation: float 3s ease-in-out infinite; }
+.doctor { top: 90px; left: 70px; }
+.family { bottom: 80px; right: 70px; animation-delay: 1s; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@media (max-width: 800px) { .hero-layout { grid-template-columns: 1fr; } }

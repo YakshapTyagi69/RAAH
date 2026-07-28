@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RAAH - Home</title>
+    <link rel="stylesheet" href="../src/styles/globals.css" />
+    <link rel="stylesheet" href="../src/styles/home.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">+</div>
+          <div>
+            <h1>RAAH</h1>
+            <p>Rural Accessible Affordable Healthcare</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <select id="languageToggle" class="pill-select">
+            <option value="en">English</option>
+            <option value="hi">हिंदी</option>
+            <option value="mr">मराठी</option>
+            <option value="bn">বাংলা</option>
+            <option value="ta">தமிழ்</option>
+            <option value="te">తెలుగు</option>
+          </select>
+          <a href="../src/features/login/Login.html" class="btn btn-primary">Login</a>
+        </div>
+      </header>
+
+      <main class="hero-layout">
+        <section class="hero-copy">
+          <p class="eyebrow" data-i18n="missionTag">Trusted care for every village</p>
+          <h2 data-i18n="heroTitle">Bringing Healthcare to Every Village</h2>
+          <p class="hero-text" data-i18n="heroText">Simple telemedicine support, quick symptom checks, and emergency help for rural families.</p>
+          <div class="hero-actions">
+            <a href="../src/features/login/Login.html" class="btn btn-primary btn-lg" data-i18n="bookConsultation">Book Consultation</a>
+            <a href="../src/features/dashboard/Dashboard.html" class="btn btn-secondary btn-lg" data-i18n="trySymptomChecker">Try AI Symptom Checker</a>
+          </div>
+        </section>
+        <section class="hero-art" aria-hidden="true">
+          <div class="art-card">
+            <div class="emoji doctor">🧑‍⚕️</div>
+            <div class="emoji family">👨‍👩‍👧‍👦</div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="../src/App.js"></script>
+  </body>
+</html>

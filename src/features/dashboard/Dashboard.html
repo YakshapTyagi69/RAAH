@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RAAH - Dashboard</title>
+    <link rel="stylesheet" href="../../styles/globals.css" />
+    <link rel="stylesheet" href="../../styles/dashboard.css" />
+    <link rel="stylesheet" href="../../styles/sos.css" />
+    <link rel="stylesheet" href="../../styles/doctorJi.css" />
+  </head>
+  <body>
+    <div class="dashboard-layout">
+      <aside class="sidebar">
+        <div class="brand sidebar-brand">
+          <div class="brand-mark">+</div>
+          <div>
+            <h1>RAAH</h1>
+            <p>Care</p>
+          </div>
+        </div>
+        <nav class="nav-icons" aria-label="Sidebar navigation">
+          <button class="nav-item active">🏠</button>
+          <button class="nav-item">🗓️</button>
+          <button class="nav-item">🩺</button>
+          <button class="nav-item">📄</button>
+          <button class="nav-item">🔔</button>
+          <button class="nav-item">👤</button>
+        </nav>
+        <div class="sidebar-footer">
+          <select id="languageToggle2" class="pill-select">
+            <option value="en">English</option>
+            <option value="hi">हिंदी</option>
+            <option value="mr">मराठी</option>
+            <option value="bn">বাংলা</option>
+            <option value="ta">தமிழ்</option>
+            <option value="te">తెలుగు</option>
+          </select>
+        </div>
+      </aside>
+
+      <main class="dashboard-content">
+        <header class="dashboard-header">
+          <div>
+            <p class="eyebrow" data-i18n="dashboardGreeting">Welcome back</p>
+            <h2 data-i18n="greeting">Hello Ram 👋</h2>
+          </div>
+          <div class="status-pill" data-i18n="status">Connected • Telehealth</div>
+        </header>
+
+        <section class="card-grid">
+          <article class="card appointment-card">
+            <div class="card-header">
+              <h3 data-i18n="upcomingAppointment">Upcoming Appointment</h3>
+              <span class="chip" data-i18n="today">Today</span>
+            </div>
+            <div class="appt-details">
+              <strong>Dr. Meera Sharma</strong>
+              <p>2:30 PM • General Checkup</p>
+            </div>
+            <button class="btn btn-primary" id="startConsultation" data-i18n="startConsultation">Start Consultation</button>
+          </article>
+
+          <article class="card summary-card">
+            <div class="card-header">
+              <h3 data-i18n="healthSummary">Health Summary</h3>
+              <span class="chip accent" data-i18n="stable">Stable</span>
+            </div>
+            <div class="metrics">
+              <div><strong>98%</strong><span data-i18n="adherence">Medicine Adherence</span></div>
+              <div><strong>72</strong><span data-i18n="bp">Blood Pressure</span></div>
+              <div><strong>98</strong><span data-i18n="oxygen">Oxygen</span></div>
+            </div>
+          </article>
+        </section>
+
+        <section class="action-grid">
+          <button class="action-card" id="medicineHistoryBtn" data-i18n="quickAction1">🧪 View Medicine History</button>
+          <button class="action-card" id="downloadReportBtn" data-i18n="quickAction2">📥 Download Reports</button>
+          <button class="action-card" id="consultNowBtn" data-i18n="quickAction3">💬 Chat with Doctor</button>
+        </section>
+
+        <section class="details-panel" id="detailPanel" hidden></section>
+
+        <form id="appointmentForm" class="mini-form">
+          <h4 data-i18n="bookAppointment">Book a follow-up</h4>
+          <input id="doctorName" type="text" placeholder="Dr. Meera Sharma" />
+          <input id="appointmentTime" type="text" placeholder="Tomorrow 10:00 AM" />
+          <button class="btn btn-primary" type="submit" data-i18n="bookNow">Book slot</button>
+          <p id="appointmentMessage" class="helper-text"></p>
+        </form>
+      </main>
+    </div>
+
+    <button class="sos-btn" id="sosButton" aria-label="Emergency SOS"><span>SOS</span><small data-i18n="hold3s">Hold 3s</small></button>
+    <button class="chat-toggle" id="chatToggle" aria-label="Open Doctor Ji chatbot">🤖</button>
+
+    <div class="chatbot-window" id="chatbotWindow">
+      <div class="chatbot-header">
+        <div class="avatar">👩‍⚕️</div>
+        <div>
+          <h3>Doctor Ji</h3>
+          <p data-i18n="doctorJiSubtitle">Friendly health guidance</p>
+        </div>
+      </div>
+      <div class="chatbot-body" id="chatbotBody">
+        <div class="bubble bot">Hello! I can guide you with common symptoms. Tap a symptom to begin.</div>
+      </div>
+      <div class="symptom-buttons">
+        <button class="symptom-btn" data-symptom="fever">🤒 Fever</button>
+        <button class="symptom-btn" data-symptom="cough">😷 Cough</button>
+        <button class="symptom-btn" data-symptom="headache">🤕 Headache</button>
+        <button class="symptom-btn" data-symptom="stomach">🤢 Stomach Pain</button>
+      </div>
+      <div class="chatbot-footer">
+        <button class="icon-btn" aria-label="Voice input">🎤</button>
+        <input type="text" id="chatInput" placeholder="Type a message" />
+        <button class="icon-btn" id="sendChat">➤</button>
+      </div>
+    </div>
+
+    <div class="modal" id="sosModal" aria-hidden="true">
+      <div class="modal-content">
+        <h3 data-i18n="sosTitle">Emergency Request Sent</h3>
+        <p data-i18n="sosMessage">🚑 Ambulance Called, 📍 Location Shared, 📞 Contact Notified</p>
+        <button class="btn btn-primary" id="closeModal" data-i18n="close">Close</button>
+      </div>
+    </div>
+
+    <script type="module" src="../../App.js"></script>
+  </body>
+</html>

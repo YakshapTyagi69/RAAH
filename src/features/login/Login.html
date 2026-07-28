@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RAAH - Login</title>
+    <link rel="stylesheet" href="../../styles/globals.css" />
+    <link rel="stylesheet" href="../../styles/login.css" />
+  </head>
+  <body>
+    <div class="auth-shell">
+      <div class="auth-card">
+        <a href="../../../public/index.html" class="back-link">← Back</a>
+        <div class="auth-icon">�</div>
+        <div class="auth-switch" role="tablist">
+          <button class="tab active" type="button" data-mode="login" data-i18n="loginTab">Login</button>
+          <button class="tab" type="button" data-mode="signup" data-i18n="signupTab">Sign Up</button>
+        </div>
+        <h2 data-i18n="loginTitle">Welcome to RAAH</h2>
+        <p data-i18n="loginText">Sign in or create an account with email and password.</p>
+        <form id="authForm" class="auth-form">
+          <input type="email" id="email" placeholder="Email" required />
+          <input type="password" id="password" placeholder="Password" required />
+          <input type="password" id="confirmPassword" class="hidden" placeholder="Confirm Password" />
+          <button class="btn btn-primary btn-lg" id="submitAuth" type="submit" data-i18n="loginButton">Login</button>
+        </form>
+        <p id="authMessage" class="helper-text" data-i18n="authHint">Use your email and password to continue.</p>
+      </div>
+    </div>
+    <script type="module" src="../../App.js"></script>
+  </body>
+</html>
